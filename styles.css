@@ -813,3 +813,6 @@ ul { list-style: none; }
 .cards-accepted { max-width: 1100px; margin: 0 auto; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow); background: var(--white); }
 .cards-accepted img { width: 100%; height: auto; display: block; }
 @media (max-width: 520px) { .cards-accepted { border-radius: 12px; } }
+
+/* A4 Papers page banner: dark slate instead of red, so the red B2B box stands out */
+.page-hero.a4 { background: radial-gradient(circle at 85% 30%, rgba(243, 111, 32, 0.22), transparent 45%), linear-gradient(120deg, #1e293b 0%, #334155 55%, #475569 100%); }
