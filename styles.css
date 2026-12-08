@@ -828,3 +828,13 @@ ul { list-style: none; }
 .footer-logo img { height: 60px; }
 .chat-logo { background: none; padding: 0; }
 .chat-logo img { height: 40px; }
+
+/* A4 banner: B2B box is a transparent cut-out, so the grey banner shows behind it (no white card) */
+.page-hero .art .hero-img.cutout { background: none; box-shadow: none; padding: 0; border-radius: 0; object-fit: contain; }
+
+/* Header: same solid blue as the "Chat with us" button (no gradient) */
+.site-header { background: var(--blue); }
+@media (max-width: 900px) { .nav { background: var(--blue); } }
+
+/* Home A4 banner: paper photo is a transparent cut-out, so the banner colour shows behind it (no white card) */
+.banner-img.photo.cutout { background: none; box-shadow: none; border: 0; border-radius: 0; object-fit: contain; filter: drop-shadow(0 14px 18px rgba(0, 0, 0, 0.3)); }
