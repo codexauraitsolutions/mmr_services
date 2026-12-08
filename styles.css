@@ -816,3 +816,19 @@ ul { list-style: none; }
 
 /* A4 Papers page banner: dark slate instead of red, so the red B2B box stands out */
 .page-hero.a4 { background: radial-gradient(circle at 85% 30%, rgba(243, 111, 32, 0.22), transparent 45%), linear-gradient(120deg, #1e293b 0%, #334155 55%, #475569 100%); }
+
+/* ---------- Orange logo everywhere (same as the "Get a Free Quote" popup) ----------
+   logo.png has a blue circle + dark tagline, so it sits on a white badge
+   wherever the background is blue/dark. */
+.site-header .logo {
+  display: inline-flex; align-items: center;
+  background: var(--white); border-radius: 12px; padding: 4px 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+}
+.site-header .logo img { height: 56px; }
+@media (max-width: 720px) { .site-header .logo img { height: 46px; } .site-header .logo { padding: 3px 9px; } }
+@media (max-width: 360px) { .site-header .logo img { height: 40px; } }
+.footer-logo { background: var(--white); padding: 8px 14px; border-radius: 14px; }
+.footer-logo img { height: 58px; }
+.chat-logo { background: var(--white); border-radius: 10px; padding: 3px 6px; }
+.chat-logo img { height: 36px; }
