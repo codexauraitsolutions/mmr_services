@@ -884,3 +884,13 @@ ul { list-style: none; }
 
 /* Top strip above the header: slate grey with a warm orange glow in the middle (from the shared colour sample) */
 .topbar { background: linear-gradient(90deg, #4e4d5f 0%, #5e535b 25%, #6d5759 50%, #60555d 75%, #4d5266 100%); }
+
+/* Footer: all text bold */
+.site-footer, .site-footer a, .site-footer li, .site-footer address, .site-footer span, .site-footer .copy { font-weight: 700; }
+
+/* "Chat with us" button: our blue with white text */
+.chat-launcher { background: var(--blue); color: var(--white); border: 0; box-shadow: 0 12px 28px rgba(0, 84, 166, 0.4); }
+
+/* Footer: all text in the same bold dark blue as the landline number */
+.site-footer, .site-footer a, .site-footer li, .site-footer address, .site-footer span, .site-footer .copy, .footer-map { color: var(--blue-deep); font-weight: 700; }
+.site-footer a:hover, .footer-map:hover, .site-footer .landline-link:hover { color: var(--orange); }
