@@ -713,13 +713,7 @@ ul { list-style: none; }
   .cta-contact { flex: 1 1 100%; justify-content: center; }
 }
 
-/* ---------- Header fades out on scroll down, back in on scroll up ---------- */
-.site-header { transition: opacity 0.35s ease, transform 0.35s ease, box-shadow 0.35s ease; will-change: opacity, transform; }
-.site-header.header-hidden { opacity: 0; transform: translateY(-100%); pointer-events: none; box-shadow: none; }
-@media (prefers-reduced-motion: reduce) {
-  .site-header { transition: opacity 0.2s linear; }
-  .site-header.header-hidden { transform: none; }
-}
+
 
 /* ---------- Same number for call + WhatsApp: [call icon][WhatsApp icon] number ---------- */
 .tb-dual, .footer-dual, .inline-dual, .chat-dual { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; }
@@ -838,3 +832,26 @@ ul { list-style: none; }
 
 /* Home A4 banner: paper photo is a transparent cut-out, so the banner colour shows behind it (no white card) */
 .banner-img.photo.cutout { background: none; box-shadow: none; border: 0; border-radius: 0; object-fit: contain; filter: drop-shadow(0 14px 18px rgba(0, 0, 0, 0.3)); }
+
+/* Header: same mint-green background as the AEPS "mini bank" image (light, so dark links + black-tagline logo) */
+.site-header {
+  background:
+    radial-gradient(circle at 92% -40%, rgba(255, 255, 255, 0.45) 0 140px, transparent 141px),
+    linear-gradient(120deg, #eafaf2 0%, #c9eedb 100%);
+  box-shadow: 0 4px 16px rgba(15, 157, 99, 0.18);
+}
+.site-header .nav a { color: var(--blue-deep); }
+.site-header .nav a:hover { color: var(--blue-deep); background: rgba(15, 157, 99, 0.12); }
+.site-header .nav a.active { color: var(--white); background: var(--orange); }
+.site-header .menu-toggle { background: rgba(255, 255, 255, 0.6); border-color: rgba(10, 37, 71, 0.2); color: var(--blue-deep); }
+@media (max-width: 900px) {
+  .site-header .nav { background: #eafaf2; box-shadow: 0 14px 24px rgba(10, 37, 71, 0.15); }
+  .site-header .nav a { color: var(--blue-deep); }
+  .site-header .nav .nav-login { background: rgba(243, 111, 32, 0.12); color: var(--orange); }
+}
+
+/* Home A4 banner: same grey as the A4 page banner (no red) */
+.banner.a4 { background: radial-gradient(circle at 85% 30%, rgba(243, 111, 32, 0.22), transparent 45%), linear-gradient(120deg, #1e293b 0%, #334155 55%, #475569 100%); }
+
+/* Header stays fixed at the top while scrolling (never hides) */
+.site-header { position: sticky; top: 0; z-index: 50; }
