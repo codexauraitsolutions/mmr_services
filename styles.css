@@ -855,3 +855,32 @@ ul { list-style: none; }
 
 /* Header stays fixed at the top while scrolling (never hides) */
 .site-header { position: sticky; top: 0; z-index: 50; }
+
+/* ---------- Footer + chat: same mint-green as the header ---------- */
+.site-footer {
+  background:
+    radial-gradient(circle at 92% 0%, rgba(255, 255, 255, 0.45) 0 160px, transparent 161px),
+    linear-gradient(120deg, #eafaf2 0%, #c9eedb 100%);
+  color: #3b4a5e;
+}
+.site-footer h5,
+.site-footer address strong,
+.site-footer .landline-link { color: var(--blue-deep); }
+.site-footer a:hover, .site-footer li a:hover, .footer-map:hover, .site-footer .landline-link:hover { color: var(--orange); }
+.footer-map { color: #3b4a5e; }
+.footer-call svg, .footer-map svg, .footer-mail svg, .landline-link svg, .footer-dual .dual-call svg { color: var(--orange); }
+.site-footer .copy { border-top-color: rgba(10, 37, 71, 0.12); }
+
+/* "Chat with us" button (desktop pill + mobile bottom-bar button) */
+.chat-launcher {
+  background: linear-gradient(120deg, #eafaf2 0%, #c9eedb 100%);
+  color: var(--blue-deep); box-shadow: 0 10px 24px rgba(15, 157, 99, 0.28);
+  border: 1px solid rgba(15, 157, 99, 0.25);
+}
+/* Chat window header */
+.chat-head { background: linear-gradient(120deg, #eafaf2 0%, #c9eedb 100%); color: var(--blue-deep); }
+.chat-head span { color: #3b4a5e; }
+.chat-close { background: rgba(10, 37, 71, 0.08); color: var(--blue-deep); }
+
+/* Top strip above the header: slate grey with a warm orange glow in the middle (from the shared colour sample) */
+.topbar { background: linear-gradient(90deg, #4e4d5f 0%, #5e535b 25%, #6d5759 50%, #60555d 75%, #4d5266 100%); }
