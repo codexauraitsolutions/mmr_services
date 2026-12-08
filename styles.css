@@ -894,3 +894,12 @@ ul { list-style: none; }
 /* Footer: all text in the same bold dark blue as the landline number */
 .site-footer, .site-footer a, .site-footer li, .site-footer address, .site-footer span, .site-footer .copy, .footer-map { color: var(--blue-deep); font-weight: 700; }
 .site-footer a:hover, .footer-map:hover, .site-footer .landline-link:hover { color: var(--orange); }
+
+/* Bottom strip (© line): full width, same colour as the top strip, white text */
+.site-footer { padding-bottom: 0; isolation: isolate; }
+.site-footer .copy { position: relative; border-top: 0; padding: 18px 0 22px; }
+.site-footer .copy::before {
+  content: ""; position: absolute; top: 0; bottom: 0; left: calc(50% - 50vw); right: calc(50% - 50vw); z-index: -1;
+  background: linear-gradient(90deg, #4e4d5f 0%, #5e535b 25%, #6d5759 50%, #60555d 75%, #4d5266 100%);
+}
+.site-footer .copy, .site-footer .copy span { color: var(--white); }
