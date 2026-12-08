@@ -198,7 +198,7 @@
     panel.hidden = true;
     panel.innerHTML =
       '<header class="chat-head">' +
-        '<span class="chat-logo"><img src="images/logo-light.png" alt="MMR SERVICES" width="1026" height="440"></span>' +
+        '<span class="chat-logo"><img src="images/mmr-logo.png" alt="MMR SERVICES" width="942" height="401"></span>' +
         '<div><strong>Customer Support</strong><span><i></i>Online &middot; replies instantly</span></div>' +
         '<button type="button" class="chat-close" aria-label="Close chat">' + ICON_CLOSE + '</button>' +
       '</header>' +

@@ -43,7 +43,7 @@
       '<div class="quote-modal" role="dialog" aria-modal="true" aria-labelledby="quote-title">' +
         '<button type="button" class="quote-close" aria-label="Close">' + ICON_CLOSE + '</button>' +
         '<div class="quote-head">' +
-          '<img src="images/logo.png" alt="MMR SERVICES" width="1065" height="475">' +
+          '<img src="images/mmr-logo.png" alt="MMR SERVICES" width="942" height="401">' +
           '<h2 id="quote-title">Get a Free Quote</h2>' +
           '<p>Tell us what you need and our team will get back to you quickly.</p>' +
         '</div>' +
